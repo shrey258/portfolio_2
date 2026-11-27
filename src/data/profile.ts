@@ -29,6 +29,21 @@ export type Role = {
 
 export const roles: Role[] = [
   {
+    company: "Agent Native",
+    title: "Software Engineer · Contract",
+    dates: "Oct 2026 – now",
+    summary:
+      "v2: version control for videos made with coding agents. 102 merged PRs in 5 weeks across a Go CLI I built from scratch and the v2.video site.",
+    highlights: [
+      "Built the v2 CLI in Go and open-sourced it (MIT): every version saved with the prompt that made it, git for code, a content-hashed store for media.",
+      "Comment loop: timed comments and drawings on a video reach the coding agent, which fixes them and marks them resolved.",
+      "Resumable 64 MiB uploads to Cloudflare R2, a one-line installer and ed25519-signed self-updates, with end-to-end CI on macOS and Linux.",
+      "Most of v2.video: Clerk sign-in, CLI login by approving a code, the landing page, public profiles, share cards, stars and follows.",
+    ],
+    tags: ["Go", "React", "Convex", "Cloudflare R2", "Agents"],
+    logo: { src: "/logos/v2.svg", bg: "#110f0a" },
+  },
+  {
     company: "Vibecode",
     title: "Software Engineer",
     dates: "Feb – Sep 2026",
@@ -105,6 +120,14 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    name: "v2",
+    line: "Version control for videos made with coding agents.",
+    detail:
+      "The open-source Go CLI I built at Agent Native. Save every version with its prompt, compare them in the browser, and leave timed comments your agent reads and fixes.",
+    tags: ["Go", "Cloudflare R2", "Claude Code"],
+    href: "https://github.com/agentnativeinc/v2",
+  },
   {
     name: "Email Tracker",
     line: "Gmail open and click tracking, with nothing added to your email.",
