@@ -33,14 +33,14 @@ export const roles: Role[] = [
     title: "Software Engineer · Contract",
     dates: "Oct 2026 – now",
     summary:
-      "v2: version control for videos made with coding agents. 102 merged PRs in 5 weeks across a Go CLI I built from scratch and the v2.video site.",
+      "v2, the GitHub for video editing: a Go CLI that saves and pushes versions of agent-made videos, and v2.video, which hosts and shares them. 102 merged PRs in 5 weeks.",
     highlights: [
-      "Built the v2 CLI in Go and open-sourced it (MIT): every version saved with the prompt that made it, git for code, a content-hashed store for media.",
-      "Comment loop: timed comments and drawings on a video reach the coding agent, which fixes them and marks them resolved.",
-      "Resumable 64 MiB uploads to Cloudflare R2, a one-line installer and ed25519-signed self-updates, with end-to-end CI on macOS and Linux.",
-      "Most of v2.video: Clerk sign-in, CLI login by approving a code, the landing page, public profiles, share cards, stars and follows.",
+      "Built the push path end to end: CLI sign-in and upload, resumable 64 MiB uploads to Cloudflare R2 with hash checks, and a migration of every file off Convex storage.",
+      "Built the v2 CLI in Go and open-sourced it (MIT), with a one-line installer and signed self-updates on macOS and Linux.",
+      "Growth: the signed-out landing page, share cards for X, Slack, Discord and iMessage, links AI agents can read, and PostHog analytics.",
+      "Social: public profiles, stars, follows and a Following feed, plus home search and galleries that keep each video's true shape.",
     ],
-    tags: ["Go", "React", "Convex", "Cloudflare R2", "Agents"],
+    tags: ["Go", "React", "Convex", "Cloudflare R2", "PostHog"],
     logo: { src: "/logos/v2.svg", bg: "#110f0a" },
   },
   {
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     name: "v2",
     line: "Version control for videos made with coding agents.",
     detail:
-      "The open-source Go CLI I built at Agent Native. Save every version with its prompt, compare them in the browser, and leave timed comments your agent reads and fixes.",
+      "The open-source Go CLI I built at Agent Native. Save every version with the prompt that made it, compare versions, and push them to v2.video to share.",
     tags: ["Go", "Cloudflare R2", "Claude Code"],
     href: "https://github.com/agentnativeinc/v2",
   },
